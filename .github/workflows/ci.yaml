@@ -3,11 +3,12 @@ name: CI/CD Pipeline with Tomcat
 on:
   push:
     branches:
-      - main
+      - pre-prod
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    environment: pre-prod
 
     steps:
 
