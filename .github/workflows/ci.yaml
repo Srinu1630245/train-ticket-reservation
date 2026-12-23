@@ -3,11 +3,12 @@ name: CI/CD Pipeline with Tomcat
 on:
   push:
     branches:
-      - main
+      - test
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    environment: test
 
     steps:
 
